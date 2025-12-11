@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-br" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Adoção de Animais</title>
+
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="logo">🐾 Adoção Amorosa</div>
+
+    <nav class="menu" id="nav-menu">
+      <a href="#">Início</a>
+      <a href="#lista-animais">Animais</a>
+      <a href="#form-section">Cadastrar</a>
+    </nav>
+
+    <div class="header-buttons">
+      <button id="theme-toggle" class="btn-toggle">🌙</button>
+      <button class="hamburger" id="hamburger">☰</button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Adote um amigo hoje</h1>
+      <p>Transforme uma vida dando amor, carinho e um novo lar a um animalzinho.</p>
+      <a href="#lista-animais" class="btn-primary">Ver Animais</a>
+    </div>
+  </section>
+
+  <!-- CONTAINER PRINCIPAL -->
+  <main class="container">
+
+    <!-- LISTA DE ANIMAIS -->
+    <section id="lista-animais">
+      <h2>Animais Disponíveis</h2>
+      <div id="cards-container"></div>
+    </section>
+
+    <!-- FORMULÁRIO -->
+    <section id="form-section" class="form-section">
+      <h2>Cadastrar Novo Animal</h2>
+
+      <form id="form-animal">
+        <div class="input-group">
+          <label>Nome</label>
+          <input type="text" name="nome" required>
+        </div>
+
+        <div class="input-group">
+          <label>Espécie</label>
+          <input type="text" name="especie" required>
+        </div>
+
+        <div class="input-group">
+          <label>Idade</label>
+          <input type="text" name="idade" required>
+        </div>
+
+        <div class="input-group">
+          <label>Foto (URL)</label>
+          <input type="text" name="foto_url" required>
+        </div>
+
+        <div class="input-group">
+          <label>Descrição</label>
+          <textarea name="descricao" required></textarea>
+        </div>
+
+        <button class="btn-primary" type="submit">Cadastrar</button>
+      </form>
+    </section>
+
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
